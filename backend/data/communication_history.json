@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1ed625af-5f7e-447f-90b9-fdd17a4ea45a",
+    "student_register_number": "RA2432242010021",
+    "transcription": "Hi. Hello. Good morning. ",
+    "clarity": 85,
+    "confidence": 80,
+    "articulation": 0,
+    "feedback": "Real-time transcription completed successfully.",
+    "suggestions": "",
+    "analysis": {},
+    "timestamp": "2025-09-20T17:13:48.211Z",
+    "type": "communication_skills"
+  },
+  {
+    "student_register_number": "RA2432242010030",
+    "transcription": "Hello, good morning. How are you? ",
+    "overall_score": 83,
+    "clarity": 85,
+    "confidence": 80,
+    "articulation": 0,
+    "feedback": "Real-time transcription completed successfully.",
+    "suggestions": "",
+    "analysis": {},
+    "time_taken": "N/A",
+    "subject": "Communication",
+    "date": "2025-10-18T10:24:24.317122",
+    "communication_id": "comm_2_1760763264"
+  },
+  {
+    "student_register_number": "RA2432242010021",
+    "transcription": "Hello, guys, How are you? Good morning. ",
+    "overall_score": 64,
+    "clarity": 76,
+    "confidence": 52,
+    "articulation": 89,
+    "feedback": "Good communication skills. You have a solid foundation to build upon. Your speech is generally clear, though some words could be more distinct. Focus on enunciation for better clarity. Your confidence level could be improved. Try to speak with more conviction and use more definitive language. You articulate your thoughts exceptionally well. Your ideas are well-organized and expressed with precision. Your sentences tend to be simple. Try using more complex sentence structures to express sophisticated ideas. Excellent speech flow and rhythm. Your delivery is smooth and engaging.",
+    "suggestions": "\ud83d\udcaa **Confidence Building:**\n\u2022 Practice power poses before speaking\n\u2022 Start with smaller groups and gradually increase audience size\n\u2022 Use positive affirmations and visualize successful speaking\n\u2022 Replace hesitant language with assertive statements\n\ud83d\udcda **Sentence Complexity:**\n\u2022 Practice combining simple sentences with conjunctions\n\u2022 Use subordinate clauses to add depth to your statements\n\u2022 Study complex sentence structures in professional writing\n\ud83d\udcc8 **Daily Practice:**\n\u2022 Set aside 15 minutes daily for focused speaking practice\n\u2022 Use a mirror to observe facial expressions and body language\n\u2022 Listen to professional speakers and analyze their techniques\n\u2022 Seek feedback from others and track your progress over time",
+    "analysis": {
+      "word_count": 7,
+      "sentence_count": 0,
+      "avg_words_per_sentence": 7,
+      "vocabulary_diversity": 1,
+      "speech_quality": 0.535,
+      "filler_words": 0,
+      "complexity_score": 0,
+      "transcription_length": 35
+    },
+    "time_taken": "N/A",
+    "subject": "Communication",
+    "date": "2026-03-12T02:26:46.204224",
+    "communication_id": "comm_3_1773262606"
+  },
+  {
+    "student_register_number": "RA2432242010021",
+    "transcription": "Good morning, sweetheart. How are you? ",
+    "overall_score": 67,
+    "clarity": 75,
+    "confidence": 59,
+    "articulation": 90,
+    "feedback": "Good communication skills. You have a solid foundation to build upon. Your speech is generally clear, though some words could be more distinct. Focus on enunciation for better clarity. Your confidence level could be improved. Try to speak with more conviction and use more definitive language. You articulate your thoughts exceptionally well. Your ideas are well-organized and expressed with precision. Your sentences tend to be simple. Try using more complex sentence structures to express sophisticated ideas. Excellent speech flow and rhythm. Your delivery is smooth and engaging.",
+    "suggestions": "\ud83d\udcaa **Confidence Building:**\n\u2022 Practice power poses before speaking\n\u2022 Start with smaller groups and gradually increase audience size\n\u2022 Use positive affirmations and visualize successful speaking\n\u2022 Replace hesitant language with assertive statements\n\ud83d\udcda **Sentence Complexity:**\n\u2022 Practice combining simple sentences with conjunctions\n\u2022 Use subordinate clauses to add depth to your statements\n\u2022 Study complex sentence structures in professional writing\n\ud83d\udcc8 **Daily Practice:**\n\u2022 Set aside 15 minutes daily for focused speaking practice\n\u2022 Use a mirror to observe facial expressions and body language\n\u2022 Listen to professional speakers and analyze their techniques\n\u2022 Seek feedback from others and track your progress over time",
+    "analysis": {
+      "word_count": 6,
+      "sentence_count": 0,
+      "avg_words_per_sentence": 6,
+      "vocabulary_diversity": 1,
+      "speech_quality": 0.53,
+      "filler_words": 0,
+      "complexity_score": 0,
+      "transcription_length": 35
+    },
+    "time_taken": "N/A",
+    "subject": "Communication",
+    "date": "2026-03-12T02:39:43.786708",
+    "communication_id": "comm_4_1773263383"
+  },
+  {
+    "student_register_number": "RA2432242010021",
+    "transcription": "Hi. Hello. ",
+    "overall_score": 77,
+    "clarity": 77,
+    "confidence": 77,
+    "articulation": 82,
+    "feedback": "No speech detected or transcription too short. Your speech shows 77% clarity, 77% confidence, and 82% articulation.",
+    "suggestions": "Try speaking more clearly and with better pronunciation. Practice regularly to improve your communication skills.",
+    "analysis": {
+      "word_count": 0,
+      "sentence_count": 0,
+      "avg_words_per_sentence": 0,
+      "vocabulary_diversity": 0,
+      "speech_quality": 0.5,
+      "filler_words": 0,
+      "complexity_score": 0,
+      "transcription_length": 0
+    },
+    "time_taken": "N/A",
+    "subject": "Communication",
+    "date": "2026-03-12T11:09:06.320871",
+    "communication_id": "comm_5_1773293946"
+  }
+]

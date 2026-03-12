@@ -1,0 +1,26 @@
+# Add Python dependencies here
+fastapi
+uvicorn
+pydantic
+python-dotenv
+google-generativeai
+anyio
+bcrypt
+sqlite3
+sqlalchemy
+
+# Speech recognition and audio processing
+SpeechRecognition
+pyaudio
+pydub
+
+# Web framework and API
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# Data processing and utilities
+python-dotenv
+google-generativeai
+anyio

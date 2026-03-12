@@ -1,0 +1,62 @@
+[
+  {
+    "id": "6512a249-664e-4f6c-982c-00358a0d1fe4",
+    "user_id": "RA2432242010026",
+    "title": "New Feedback Received",
+    "message": "Teacher TEACH001 has provided general feedback for you.",
+    "type": "feedback",
+    "status": "read",
+    "related_id": "fb_12_1758399807",
+    "teacher_name": "TEACH001",
+    "created_at": "2025-09-21T01:53:27.778292",
+    "read_at": "2025-09-21T01:54:34.429363"
+  },
+  {
+    "id": "a051fc4e-6442-46dc-84b8-61c518ce0c53",
+    "user_id": "RA2432242010021",
+    "title": "New Feedback Received",
+    "message": "Teacher TEACH001 has provided general feedback for you.",
+    "type": "feedback",
+    "status": "read",
+    "related_id": "fb_13_1758461936",
+    "teacher_name": "TEACH001",
+    "created_at": "2025-09-21T19:08:56.946874",
+    "read_at": "2025-09-21T19:09:27.805165"
+  },
+  {
+    "id": "de579eed-8daf-4670-8635-c06efadbcbce",
+    "user_id": "RA2432242010030",
+    "title": "New Feedback Received",
+    "message": "Teacher TEACH001 has provided coding feedback for you.",
+    "type": "feedback",
+    "status": "read",
+    "related_id": "fb_14_1760372956",
+    "teacher_name": "TEACH001",
+    "created_at": "2025-10-13T21:59:16.283158",
+    "read_at": "2025-10-13T21:59:31.472960"
+  },
+  {
+    "id": "e6baddf1-eb06-404a-b2a2-d0f98b1bd93f",
+    "user_id": "RA2432242010021",
+    "title": "New Feedback Received",
+    "message": "Teacher TEACH001 has provided general feedback for you.",
+    "type": "feedback",
+    "status": "read",
+    "related_id": "fb_15_1773263424",
+    "teacher_name": "TEACH001",
+    "created_at": "2026-03-12T02:40:24.805460",
+    "read_at": "2026-03-12T02:40:45.388424"
+  },
+  {
+    "id": "2a33eeee-afa8-46b1-87c0-06bed29b8648",
+    "user_id": "RA2432242010021",
+    "title": "New Feedback Received",
+    "message": "Teacher TEACH001 has provided coding feedback for you.",
+    "type": "feedback",
+    "status": "read",
+    "related_id": "fb_16_1773294056",
+    "teacher_name": "TEACH001",
+    "created_at": "2026-03-12T11:10:56.679603",
+    "read_at": "2026-03-12T11:11:24.216322"
+  }
+]
